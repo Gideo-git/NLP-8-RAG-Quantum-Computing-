@@ -1,0 +1,9 @@
+	Quantum Computing – Quick Notes
+Qubits vs Classical Bits:
+Classical bits are binary (0/1). Qubits exist in superpositions α|0> + β|1>, where |α|² + |β|² = 1.
+Measurement collapses the superposition to a basis state with corresponding probability.
+Key Single-Qubit Gates: Hadamard, Pauli-X/Y/Z, and phase gates.
+Two-Qubit Entangling Gates: CNOT and CZ create entanglement.
+Algorithms: Shor’s, Grover’s, VQE, QAOA.
+Noise & NISQ: Decoherence, gate infidelity, readout error.
+
